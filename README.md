@@ -58,11 +58,6 @@ npx skills add nikhonit/google-spam-checker
 Download [google-spam-checker.zip](https://github.com/nikhonit/google-spam-checker/raw/main/dist/google-spam-checker.zip),
 then go to Settings → Capabilities → Skills → Upload skill.
 
-**GitHub CLI**
-```bash
-gh skill install nikhonit/google-spam-checker
-```
-
 ## Use it
 
 With an agent, just ask:
