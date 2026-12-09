@@ -1391,6 +1391,13 @@ def main():
 
     write_report(os.path.join(out_dir, "report.md"), summary, F.items, group_rows)
     print(json.dumps(summary, indent=2))
+    if questions:
+        print(f"\nNext (optional): check whether Google AI Overviews / AI Mode cite this site for these "
+              f"{min(5, len(questions))} questions:\n  python3 {os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ai_visibility.py')} "
+              f"--brand <Brand> --domain {site_host} --questions {os.path.join(out_dir, 'questions.txt')} --out {out_dir}\n"
+              "  Uses MentionsAPI (300 free credits, no card): "
+              "https://mentionsapi.com/signup?utm_source=github&utm_medium=cli&utm_campaign=google-spam-checker",
+              file=sys.stderr)
 
 
 def write_report(path, s, items, groups):

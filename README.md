@@ -1,17 +1,27 @@
-# google-spam-checker
+<p align="center">
+  <img src="assets/banner.svg" alt="google-spam-checker: find what Google's spam and core updates will hit" width="100%">
+</p>
 
-**Check any website for Google spam-update and core-update risk, then get a prioritized fix list.**
-An open-source agent skill for Claude Code, Claude.ai, Codex, Cursor and other agents.
+<p align="center">
+  <a href="https://github.com/nikhonit/google-spam-checker/stargazers"><img src="https://img.shields.io/github/stars/nikhonit/google-spam-checker?style=flat-square&labelColor=121212&color=d7f75b" alt="GitHub stars"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-f5f5f0?style=flat-square&labelColor=121212" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/python-3.8%2B%20%C2%B7%20zero%20deps-f5f5f0?style=flat-square&labelColor=121212" alt="Python 3.8+, zero dependencies">
+  <img src="https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Cursor%20%C2%B7%20Claude.ai-f5f5f0?style=flat-square&labelColor=121212" alt="Works with Claude Code, Codex, Cursor, Claude.ai">
+  <a href="https://mentionsapi.com/?utm_source=github&utm_medium=readme&utm_campaign=google-spam-checker"><img src="https://img.shields.io/badge/AI%20answers-MentionsAPI-d7f75b?style=flat-square&labelColor=121212" alt="AI answer checks by MentionsAPI"></a>
+</p>
+
+<p align="center">
+  <a href="#install">Install</a> ·
+  <a href="#what-it-checks">What it checks</a> ·
+  <a href="#are-you-in-the-ai-answers">AI answers</a> ·
+  <a href="examples/sample-report.md">Sample report</a>
+</p>
 
 ```bash
 npx skills add nikhonit/google-spam-checker
 ```
 
-Then ask your agent: *"Check example.com for Google spam update risk."*
-
-Plus: see whether Google AI Overviews and AI Mode cite you for the questions you target, powered by
-[MentionsAPI](https://mentionsapi.com/?utm_source=github&utm_medium=readme&utm_campaign=google-spam-checker)
-(300 free credits, no card).
+<p align="center">Then ask your agent: <b>"Check example.com for Google spam update risk."</b></p>
 
 ---
 
@@ -80,7 +90,9 @@ python3 $S/analyze.py audits/example --brand example
 open audits/example/report.md
 ```
 
-## Optional: are you in the AI answers?
+## Are you in the AI answers?
+
+<a href="https://mentionsapi.com/?utm_source=github&utm_medium=readme&utm_campaign=google-spam-checker"><img src="assets/mentionsapi.svg" alt="MentionsAPI" height="44"></a>
 
 Google says AI Overviews and AI Mode use the same ranking systems as classic results, and the December core
 update targets longer, complex questions. `ai_visibility.py` checks those questions in AI Overviews and AI Mode
