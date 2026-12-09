@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "nikhonit",
+  "description": "SEO and AI-search skills by Nikhil Kumar",
+  "owner": {
+    "name": "Nikhil Kumar",
+    "url": "https://github.com/nikhonit"
+  },
+  "plugins": [
+    {
+      "name": "google-spam-checker",
+      "source": "./",
+      "description": "Audit a site for Google spam-update and core-update risk (scaled/templated pages, doorways, cloaking, hidden links, link spam, hacked content) and get a prioritized fix report.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Nikhil Kumar",
+        "url": "https://github.com/nikhonit"
+      },
+      "homepage": "https://github.com/nikhonit/google-spam-checker",
+      "repository": "https://github.com/nikhonit/google-spam-checker",
+      "license": "MIT",
+      "keywords": [
+        "seo",
+        "google",
+        "spam-update",
+        "core-update",
+        "audit",
+        "ai-overviews"
+      ],
+      "category": "marketing",
+      "strict": false,
+      "skills": [
+        "./skills/google-spam-checker"
+      ],
+      "tags": [
+        "seo",
+        "google",
+        "spam-update",
+        "core-update",
+        "audit",
+        "ai-overviews"
+      ]
+    }
+  ]
+}
