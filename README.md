@@ -55,7 +55,7 @@ npx skills add nikhonit/google-spam-checker
 ```
 
 **Claude.ai / Claude Desktop**
-Download `google-spam-checker.zip` from the [latest release](https://github.com/nikhonit/google-spam-checker/releases/latest),
+Download [google-spam-checker.zip](https://github.com/nikhonit/google-spam-checker/raw/main/dist/google-spam-checker.zip),
 then go to Settings → Capabilities → Skills → Upload skill.
 
 **GitHub CLI**
